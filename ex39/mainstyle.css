@@ -1,0 +1,24 @@
+#customers{
+    font-family: 'Times New Roman', Times, serif;
+    /* width: 100%; */
+    border-collapse:collapse;
+}
+#customers td,th {
+    font-size: 14pt;
+    border: 1.5px solid #98bf21;
+    padding: 5px 35px 3px 10px;
+}
+#customers th {
+    font-size: 15pt;
+    text-align: left;
+    padding-top: 5px;
+    padding-bottom: 4px;
+    background-color:#A7C942;
+    color:#ffffff;
+}
+#customers tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+#customers tr:nth-child(even) {
+    background-color: #dbef9e;
+}
